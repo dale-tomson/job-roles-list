@@ -1,0 +1,1753 @@
+{
+  "Academic Librarian": [
+    "Academic Librarian"
+  ],
+  "Accountant": [
+    "Junior Accountant",
+    "Accountant",
+    "Senior Accountant",
+    "Finance Manager",
+    "Financial Controller",
+    "Chief Financial Officer (CFO)"
+  ],
+  "Accounting Technician": [
+    "Trainee Accounting Technician",
+    "Accounting Technician",
+    "Senior Accounting Technician",
+    "Lead Accounting Technician"
+  ],
+  "Actuary": [
+    "Actuary"
+  ],
+  "Adult Nurse": [
+    "Adult Nurse"
+  ],
+  "Advertising Account executive": [
+    "Advertising Account executive"
+  ],
+  "Advertising Account planner": [
+    "Advertising Account planner"
+  ],
+  "Advertising Copywriter": [
+    "Advertising Copywriter"
+  ],
+  "Advice Worker": [
+    "Advice Worker"
+  ],
+  "Aeronautical Engineer": [
+    "Graduate Aeronautical Engineer",
+    "Aeronautical Engineer",
+    "Senior Aeronautical Engineer",
+    "Principal Aeronautical Engineer",
+    "Chief Aeronautical Engineer"
+  ],
+  "Agricultural Consultant": [
+    "Agricultural Consultant",
+    "Senior Agricultural Consultant",
+    "Lead Agricultural Consultant"
+  ],
+  "Agricultural Manager": [
+    "Assistant Agricultural Manager",
+    "Agricultural Manager",
+    "Senior Agricultural Manager",
+    "Head of Agricultural"
+  ],
+  "Aid Worker/Humanitarian Worker": [
+    "Aid Worker/Humanitarian Worker",
+    "Senior Aid Worker/Humanitarian Worker",
+    "Lead Aid Worker/Humanitarian Worker"
+  ],
+  "Air Traffic Controller": [
+    "Air Traffic Controller"
+  ],
+  "Airline Cabin Crew": [
+    "Airline Cabin Crew"
+  ],
+  "Amenity Horticulturist": [
+    "Amenity Horticulturist"
+  ],
+  "Analytical Chemist": [
+    "Analytical Chemist"
+  ],
+  "Animal Nutritionist": [
+    "Animal Nutritionist"
+  ],
+  "Animator": [
+    "Junior Animator",
+    "Animator",
+    "Senior Animator",
+    "Lead Animator",
+    "Principal Animator"
+  ],
+  "Archaeologist": [
+    "Archaeologist"
+  ],
+  "Architect": [
+    "Part I Architectural Assistant",
+    "Part II Architectural Assistant",
+    "Architect",
+    "Senior Architect",
+    "Associate Architect",
+    "Associate Director",
+    "Director"
+  ],
+  "Architectural Technologist": [
+    "Graduate Architectural Technologist",
+    "Architectural Technologist",
+    "Senior Architectural Technologist",
+    "Principal Architectural Technologist",
+    "Lead Architectural Technologist",
+    "Chief Architectural Technologist"
+  ],
+  "Archivist": [
+    "Archivist"
+  ],
+  "Armed Forces Officer": [
+    "Armed Forces Officer"
+  ],
+  "AromaTherapist": [
+    "AromaTherapist"
+  ],
+  "Art Therapist": [
+    "Art Therapist"
+  ],
+  "Arts Administrator": [
+    "Arts Administrator"
+  ],
+  "Auditor": [
+    "Junior Auditor",
+    "Auditor",
+    "Senior Auditor",
+    "Audit Manager",
+    "Senior Audit Manager",
+    "Director of Audit"
+  ],
+  "Automotive Engineer": [
+    "Graduate Automotive Engineer",
+    "Automotive Engineer",
+    "Senior Automotive Engineer",
+    "Principal Automotive Engineer",
+    "Lead Automotive Engineer",
+    "Chief Automotive Engineer"
+  ],
+  "Barrister": [
+    "Pupil Barrister",
+    "Barrister",
+    "Senior Barrister",
+    "King's Counsel (KC)"
+  ],
+  "Barrister's Clerk": [
+    "Barrister's Clerk"
+  ],
+  "Bid Manager": [
+    "Assistant Bid Manager",
+    "Bid Manager",
+    "Senior Bid Manager",
+    "Head of Bid"
+  ],
+  "Bilingual Secretary": [
+    "Bilingual Secretary"
+  ],
+  "Biomedical Engineer": [
+    "Graduate Biomedical Engineer",
+    "Biomedical Engineer",
+    "Senior Biomedical Engineer",
+    "Principal Biomedical Engineer",
+    "Lead Biomedical Engineer",
+    "Chief Biomedical Engineer"
+  ],
+  "Biomedical Scientist": [
+    "Junior Biomedical Scientist",
+    "Biomedical Scientist",
+    "Senior Biomedical Scientist",
+    "Principal Biomedical Scientist",
+    "Chief Biomedical Scientist"
+  ],
+  "Biotechnologist": [
+    "Biotechnologist"
+  ],
+  "Border Force Officer": [
+    "Border Force Officer"
+  ],
+  "Brand Manager": [
+    "Assistant Brand Manager",
+    "Brand Manager",
+    "Senior Brand Manager",
+    "Group Brand Manager",
+    "Head of Brand",
+    "Brand Director"
+  ],
+  "Broadcasting Presenter": [
+    "Broadcasting Presenter"
+  ],
+  "Building Control Officer/Surveyor": [
+    "Building Control Officer/Surveyor"
+  ],
+  "Building Services Engineer": [
+    "Graduate Building Services Engineer",
+    "Building Services Engineer",
+    "Senior Building Services Engineer",
+    "Principal Building Services Engineer",
+    "Lead Building Services Engineer",
+    "Chief Building Services Engineer"
+  ],
+  "Building Surveyor": [
+    "Graduate Building Surveyor",
+    "Building Surveyor",
+    "Senior Building Surveyor",
+    "Associate Building Surveyor",
+    "Principal Building Surveyor"
+  ],
+  "Business Analyst": [
+    "Junior Business Analyst",
+    "Business Analyst",
+    "Senior Business Analyst",
+    "Lead Business Analyst",
+    "Principal Business Analyst",
+    "Business Analyst I",
+    "Business Analyst II",
+    "Business Analyst III"
+  ],
+  "Camera Operator": [
+    "Camera Operator"
+  ],
+  "Careers Adviser (Higher Education)": [
+    "Careers Adviser (HE)",
+    "Senior Careers Adviser (HE)",
+    "Head of Careers (HE)"
+  ],
+  "Careers Adviser": [
+    "Careers Adviser",
+    "Senior Careers Adviser",
+    "Lead Careers Adviser"
+  ],
+  "Careers Consultant": [
+    "Careers Consultant",
+    "Senior Careers Consultant",
+    "Principal Careers Consultant"
+  ],
+  "Cartographer": [
+    "Cartographer"
+  ],
+  "Catering Manager": [
+    "Assistant Catering Manager",
+    "Catering Manager",
+    "Senior Catering Manager",
+    "Head of Catering"
+  ],
+  "Charities Administrator": [
+    "Charities Administrator"
+  ],
+  "Charities Fundraiser": [
+    "Charities Fundraiser"
+  ],
+  "Chemical (Process) Engineer": [
+    "Graduate Chemical (Process) Engineer",
+    "Chemical (Process) Engineer",
+    "Senior Chemical (Process) Engineer",
+    "Principal Chemical (Process) Engineer",
+    "Lead Chemical (Process) Engineer",
+    "Chief Chemical (Process) Engineer"
+  ],
+  "Child PsychoTherapist": [
+    "Child PsychoTherapist"
+  ],
+  "Children's Nurse": [
+    "Children's Nurse"
+  ],
+  "Chiropractor": [
+    "Chiropractor"
+  ],
+  "Civil Engineer": [
+    "Graduate Civil Engineer",
+    "Civil Engineer",
+    "Senior Civil Engineer",
+    "Principal Civil Engineer",
+    "Associate Civil Engineer",
+    "Civil Engineer I",
+    "Civil Engineer II",
+    "Civil Engineer III"
+  ],
+  "Civil Service Administrator": [
+    "Civil Service Administrator"
+  ],
+  "Clinical Biochemist": [
+    "Clinical Biochemist"
+  ],
+  "Clinical Cytogeneticist": [
+    "Clinical Cytogeneticist"
+  ],
+  "Clinical Microbiologist": [
+    "Clinical Microbiologist"
+  ],
+  "Clinical Molecular Geneticist": [
+    "Clinical Molecular Geneticist"
+  ],
+  "Clinical Research Associate": [
+    "Clinical Research Associate"
+  ],
+  "Clinical Scientist": [
+    "Clinical Scientist"
+  ],
+  "Clothing Technologist": [
+    "Clothing Technologist"
+  ],
+  "Colour Technologist": [
+    "Colour Technologist"
+  ],
+  "Commercial Airline Pilot": [
+    "Commercial Airline Pilot"
+  ],
+  "Commercial Horticulturist": [
+    "Commercial Horticulturist"
+  ],
+  "Commercial/Residential Surveyor": [
+    "Commercial/Residential Surveyor"
+  ],
+  "Commissioning Editor": [
+    "Commissioning Editor"
+  ],
+  "Commissioning Engineer": [
+    "Graduate Commissioning Engineer",
+    "Commissioning Engineer",
+    "Senior Commissioning Engineer",
+    "Principal Commissioning Engineer",
+    "Lead Commissioning Engineer",
+    "Chief Commissioning Engineer"
+  ],
+  "Commodity Broker": [
+    "Commodity Broker"
+  ],
+  "Communications Engineer": [
+    "Graduate Communications Engineer",
+    "Communications Engineer",
+    "Senior Communications Engineer",
+    "Principal Communications Engineer",
+    "Lead Communications Engineer",
+    "Chief Communications Engineer"
+  ],
+  "Community Arts Worker": [
+    "Community Arts Worker",
+    "Senior Community Arts Worker",
+    "Lead Community Arts Worker"
+  ],
+  "Community Education Officer": [
+    "Community Education Officer"
+  ],
+  "Community Worker": [
+    "Community Worker"
+  ],
+  "Company Secretary": [
+    "Company Secretary"
+  ],
+  "Computer Sales Support": [
+    "Computer Sales Support"
+  ],
+  "Computer Scientist": [
+    "Junior Computer Scientist",
+    "Computer Scientist",
+    "Senior Computer Scientist",
+    "Principal Computer Scientist",
+    "Chief Computer Scientist"
+  ],
+  "Conference Organiser": [
+    "Conference Organiser"
+  ],
+  "Consultant": [
+    "Analyst",
+    "Associate Consultant",
+    "Consultant",
+    "Senior Consultant",
+    "Manager",
+    "Principal",
+    "Partner"
+  ],
+  "Consumer Rights Adviser": [
+    "Consumer Rights Adviser"
+  ],
+  "Control and Instrumentation Engineer": [
+    "Graduate Control and Instrumentation Engineer",
+    "Control and Instrumentation Engineer",
+    "Senior Control and Instrumentation Engineer",
+    "Principal Control and Instrumentation Engineer",
+    "Lead Control and Instrumentation Engineer",
+    "Chief Control and Instrumentation Engineer"
+  ],
+  "Corporate Banker": [
+    "Analyst",
+    "Associate",
+    "Relationship Manager",
+    "Senior Relationship Manager",
+    "Director",
+    "Managing Director"
+  ],
+  "Corporate Treasurer": [
+    "Corporate Treasurer"
+  ],
+  "Counsellor": [
+    "Counsellor"
+  ],
+  "Court Reporter/Verbatim Reporter": [
+    "Court Reporter/Verbatim Reporter"
+  ],
+  "Credit Analyst": [
+    "Junior Credit Analyst",
+    "Credit Analyst",
+    "Senior Credit Analyst",
+    "Lead Credit Analyst",
+    "Principal Credit Analyst"
+  ],
+  "Crown Prosecution Service lawyer": [
+    "Crown Prosecution Service lawyer"
+  ],
+  "Crystallographer": [
+    "Crystallographer"
+  ],
+  "Curator": [
+    "Curator"
+  ],
+  "Customs Officer": [
+    "Customs Officer"
+  ],
+  "Cyber Security Specialist": [
+    "Junior Cyber Security Specialist",
+    "Cyber Security Specialist",
+    "Senior Cyber Security Specialist",
+    "Lead Cyber Security Specialist",
+    "Principal Cyber Security Specialist",
+    "Chief Information Security Officer (CISO)"
+  ],
+  "Dance Movement PsychoTherapist": [
+    "Dance Movement PsychoTherapist"
+  ],
+  "Data Analyst": [
+    "Junior Data Analyst",
+    "Data Analyst",
+    "Senior Data Analyst",
+    "Lead Data Analyst",
+    "Principal Data Analyst",
+    "Data Analyst I",
+    "Data Analyst II",
+    "Data Analyst III"
+  ],
+  "Data Scientist": [
+    "Associate Data Scientist",
+    "Data Scientist",
+    "Senior Data Scientist",
+    "Staff Data Scientist",
+    "Principal Data Scientist",
+    "Lead Data Scientist",
+    "Data Scientist I",
+    "Data Scientist II",
+    "Data Scientist III"
+  ],
+  "Data Visualisation Analyst": [
+    "Data Visualisation Analyst",
+    "Senior Data Visualisation Analyst",
+    "Lead Data Visualisation Analyst",
+    "Principal Data Visualisation Analyst"
+  ],
+  "Database Administrator": [
+    "Junior Database Administrator",
+    "Database Administrator",
+    "Senior Database Administrator",
+    "Lead Database Administrator",
+    "Principal Database Administrator"
+  ],
+  "Debt/Dinance Adviser": [
+    "Debt/Dinance Adviser"
+  ],
+  "Dental Hygienist": [
+    "Dental Hygienist"
+  ],
+  "Dentist": [
+    "Foundation Dentist",
+    "Dentist",
+    "Senior Dentist",
+    "Specialist Dentist",
+    "Consultant Dentist"
+  ],
+  "Design Engineer": [
+    "Graduate Design Engineer",
+    "Design Engineer",
+    "Senior Design Engineer",
+    "Principal Design Engineer",
+    "Lead Design Engineer",
+    "Chief Design Engineer"
+  ],
+  "Design Manager (Construction)": [
+    "Assistant Design Manager (Construction)",
+    "Design Manager (Construction)",
+    "Senior Design Manager (Construction)",
+    "Head of Design (Construction)"
+  ],
+  "DevOps Engineer": [
+    "Junior DevOps Engineer",
+    "DevOps Engineer",
+    "Senior DevOps Engineer",
+    "Lead DevOps Engineer",
+    "Staff DevOps Engineer",
+    "Principal DevOps Engineer",
+    "DevOps Engineer I",
+    "DevOps Engineer II",
+    "DevOps Engineer III"
+  ],
+  "Dietitian": [
+    "Dietitian",
+    "Senior Dietitian",
+    "Specialist Dietitian",
+    "Lead Dietitian",
+    "Consultant Dietitian"
+  ],
+  "Diplomatic Service": [
+    "Diplomatic Service"
+  ],
+  "Doctor (GP)": [
+    "Foundation Doctor (GP)",
+    "GP Registrar",
+    "Salaried GP",
+    "GP Partner",
+    "Senior GP Partner",
+    "Lead GP"
+  ],
+  "Doctor (Hospital)": [
+    "Foundation Year 1 Doctor",
+    "Foundation Year 2 Doctor",
+    "Core Trainee",
+    "Specialty Registrar",
+    "Specialty Doctor",
+    "Consultant",
+    "Senior Consultant"
+  ],
+  "DramaTherapist": [
+    "DramaTherapist"
+  ],
+  "Economist": [
+    "Junior Economist",
+    "Economist",
+    "Senior Economist",
+    "Principal Economist",
+    "Chief Economist"
+  ],
+  "Editorial Assistant": [
+    "Editorial Assistant"
+  ],
+  "Education Administrator": [
+    "Education Administrator"
+  ],
+  "Electrical Engineer": [
+    "Graduate Electrical Engineer",
+    "Electrical Engineer",
+    "Senior Electrical Engineer",
+    "Principal Electrical Engineer",
+    "Chief Electrical Engineer"
+  ],
+  "Electronics Engineer": [
+    "Graduate Electronics Engineer",
+    "Electronics Engineer",
+    "Senior Electronics Engineer",
+    "Principal Electronics Engineer",
+    "Lead Electronics Engineer",
+    "Chief Electronics Engineer"
+  ],
+  "Employment Advice Worker": [
+    "Employment Advice Worker"
+  ],
+  "Energy Conservation Officer": [
+    "Energy Conservation Officer"
+  ],
+  "Energy Consultant": [
+    "Energy Consultant",
+    "Senior Energy Consultant",
+    "Lead Energy Consultant"
+  ],
+  "Engineering Geologist": [
+    "Graduate Engineering Geologist",
+    "Engineering Geologist",
+    "Senior Engineering Geologist",
+    "Principal Engineering Geologist",
+    "Lead Engineering Geologist",
+    "Chief Engineering Geologist"
+  ],
+  "Environmental Education Officer": [
+    "Environmental Education Officer"
+  ],
+  "Environmental Health Officer": [
+    "Environmental Health Officer"
+  ],
+  "Environmental Manager": [
+    "Assistant Environmental Manager",
+    "Environmental Manager",
+    "Senior Environmental Manager",
+    "Head of Environmental"
+  ],
+  "Environmental Scientist": [
+    "Junior Environmental Scientist",
+    "Environmental Scientist",
+    "Senior Environmental Scientist",
+    "Principal Environmental Scientist",
+    "Chief Environmental Scientist"
+  ],
+  "Equal Opportunities Officer": [
+    "Equal Opportunities Officer"
+  ],
+  "Equality and Diversity Officer": [
+    "Equality and Diversity Officer"
+  ],
+  "Ergonomist": [
+    "Ergonomist"
+  ],
+  "Estate Agent": [
+    "Estate Agent"
+  ],
+  "Estimator": [
+    "Estimator"
+  ],
+  "European Commission Administrators": [
+    "European Commission Administrators"
+  ],
+  "Exhibition Display Designer": [
+    "Junior Exhibition Display Designer",
+    "Exhibition Display Designer",
+    "Senior Exhibition Display Designer",
+    "Lead Exhibition Display Designer",
+    "Principal Exhibition Display Designer"
+  ],
+  "Exhibition Organiser": [
+    "Exhibition Organiser"
+  ],
+  "Exploration Geologist": [
+    "Exploration Geologist"
+  ],
+  "Facilities Manager": [
+    "Assistant Facilities Manager",
+    "Facilities Manager",
+    "Senior Facilities Manager",
+    "Head of Facilities"
+  ],
+  "Field Trials Officer": [
+    "Field Trials Officer",
+    "Senior Field Trials Officer",
+    "Lead Field Trials Officer"
+  ],
+  "Financial Manager": [
+    "Finance Officer",
+    "Finance Manager",
+    "Senior Finance Manager",
+    "Head of Finance",
+    "Finance Director",
+    "CFO"
+  ],
+  "Fire Engineer": [
+    "Graduate Fire Engineer",
+    "Fire Engineer",
+    "Senior Fire Engineer",
+    "Principal Fire Engineer",
+    "Lead Fire Engineer",
+    "Chief Fire Engineer"
+  ],
+  "Firefighter": [
+    "Firefighter"
+  ],
+  "Fisheries Enforcement Officer": [
+    "Fisheries Enforcement Officer"
+  ],
+  "Fitness Centre Manager": [
+    "Assistant Fitness Centre Manager",
+    "Fitness Centre Manager",
+    "Senior Fitness Centre Manager",
+    "Head of Fitness Centre"
+  ],
+  "Food Scientist": [
+    "Junior Food Scientist",
+    "Food Scientist",
+    "Senior Food Scientist",
+    "Principal Food Scientist",
+    "Chief Food Scientist"
+  ],
+  "Food Technologist": [
+    "Food Technologist"
+  ],
+  "Forensic Scientist": [
+    "Junior Forensic Scientist",
+    "Forensic Scientist",
+    "Senior Forensic Scientist",
+    "Principal Forensic Scientist",
+    "Chief Forensic Scientist"
+  ],
+  "Freight Forwarder": [
+    "Freight Forwarder"
+  ],
+  "Geneticist": [
+    "Geneticist"
+  ],
+  "Geographical Information Systems Manager": [
+    "Assistant Geographical Information Systems Manager",
+    "Geographical Information Systems Manager",
+    "Senior Geographical Information Systems Manager",
+    "Head of Geographical Information Systems"
+  ],
+  "Geomatics/Land Surveyor": [
+    "Geomatics/Land Surveyor"
+  ],
+  "Government Lawyer": [
+    "Government Lawyer"
+  ],
+  "Government Research Officer": [
+    "Government Research Officer",
+    "Senior Government Research Officer",
+    "Lead Government Research Officer"
+  ],
+  "Graphic Designer": [
+    "Junior Graphic Designer",
+    "Graphic Designer",
+    "Senior Graphic Designer",
+    "Lead Graphic Designer",
+    "Principal Graphic Designer"
+  ],
+  "Health and Safety Adviser": [
+    "Health and Safety Adviser"
+  ],
+  "Health and Safety Inspector": [
+    "Health and Safety Inspector"
+  ],
+  "Health Promotion Specialist": [
+    "Health Promotion Specialist"
+  ],
+  "Health Service Manager": [
+    "Assistant Health Service Manager",
+    "Health Service Manager",
+    "Senior Health Service Manager",
+    "Head of Health Service"
+  ],
+  "Health Visitor": [
+    "Health Visitor"
+  ],
+  "Herbalist": [
+    "Herbalist"
+  ],
+  "Heritage Manager": [
+    "Assistant Heritage Manager",
+    "Heritage Manager",
+    "Senior Heritage Manager",
+    "Head of Heritage"
+  ],
+  "Higher Education Administrator": [
+    "Higher Education Administrator"
+  ],
+  "Higher Education Advice Worker": [
+    "Higher Education Advice Worker",
+    "Senior Higher Education Advice Worker",
+    "Lead Higher Education Advice Worker"
+  ],
+  "Homeless Support Worker": [
+    "Homeless Support Worker"
+  ],
+  "Horticultural Consultant": [
+    "Horticultural Consultant",
+    "Senior Horticultural Consultant",
+    "Lead Horticultural Consultant"
+  ],
+  "Hotel Manager": [
+    "Assistant Hotel Manager",
+    "Hotel Manager",
+    "Senior Hotel Manager",
+    "Head of Hotel"
+  ],
+  "Housing Adviser": [
+    "Housing Adviser"
+  ],
+  "Human Resources Officer": [
+    "HR Assistant",
+    "HR Officer",
+    "Senior HR Officer",
+    "HR Manager",
+    "Senior HR Manager",
+    "HR Director",
+    "Chief People Officer"
+  ],
+  "Hydrologist": [
+    "Hydrologist"
+  ],
+  "Illustrator": [
+    "Junior Illustrator",
+    "Illustrator",
+    "Senior Illustrator",
+    "Lead Illustrator"
+  ],
+  "Immigration Officer": [
+    "Immigration Officer"
+  ],
+  "Immunologist": [
+    "Immunologist"
+  ],
+  "Industrial/Product Designer": [
+    "Junior Industrial/Product Designer",
+    "Industrial/Product Designer",
+    "Senior Industrial/Product Designer",
+    "Lead Industrial/Product Designer",
+    "Principal Industrial/Product Designer"
+  ],
+  "Information Scientist": [
+    "Junior Information Scientist",
+    "Information Scientist",
+    "Senior Information Scientist",
+    "Principal Information Scientist",
+    "Chief Information Scientist"
+  ],
+  "Information Systems Manager": [
+    "Assistant Information Systems Manager",
+    "Information Systems Manager",
+    "Senior Information Systems Manager",
+    "Head of Information Systems"
+  ],
+  "Information Technology/Software Trainers": [
+    "Information Technology/Software Trainers"
+  ],
+  "Insurance Broker": [
+    "Insurance Broker"
+  ],
+  "Insurance Claims Inspector": [
+    "Insurance Claims Inspector"
+  ],
+  "Insurance Risk Surveyor": [
+    "Insurance Risk Surveyor"
+  ],
+  "Insurance Underwriter": [
+    "Insurance Underwriter"
+  ],
+  "Interpreter": [
+    "Trainee Interpreter",
+    "Interpreter",
+    "Senior Interpreter",
+    "Lead Interpreter",
+    "Head of Interpretation"
+  ],
+  "Investment Analyst": [
+    "Junior Investment Analyst",
+    "Investment Analyst",
+    "Senior Investment Analyst",
+    "Associate Investment Manager",
+    "Investment Manager",
+    "Senior Investment Manager"
+  ],
+  "Investment Banker - Corporate Finance": [
+    "Analyst",
+    "Associate",
+    "Vice President (VP)",
+    "Director",
+    "Managing Director (MD)"
+  ],
+  "Investment Banker - Operations": [
+    "Operations Analyst",
+    "Operations Associate",
+    "Operations Vice President",
+    "Operations Director",
+    "Managing Director - Operations"
+  ],
+  "Investment FUnd Manager": [
+    "Assistant Fund Manager",
+    "Fund Manager",
+    "Senior Fund Manager",
+    "Portfolio Manager",
+    "Senior Portfolio Manager",
+    "Chief Investment Officer (CIO)"
+  ],
+  "IT Consultant": [
+    "Associate IT Consultant",
+    "IT Consultant",
+    "Senior IT Consultant",
+    "Principal IT Consultant",
+    "Managing IT Consultant"
+  ],
+  "IT Support Analyst": [
+    "IT Support Analyst I",
+    "IT Support Analyst II",
+    "IT Support Analyst III",
+    "Senior IT Support Analyst",
+    "Lead IT Support Analyst"
+  ],
+  "Journalist": [
+    "Trainee Journalist",
+    "Journalist",
+    "Senior Journalist",
+    "Chief Reporter",
+    "Deputy Editor",
+    "Editor"
+  ],
+  "Laboratory Technician": [
+    "Laboratory Technician"
+  ],
+  "Land-based Engineer": [
+    "Graduate Land-based Engineer",
+    "Land-based Engineer",
+    "Senior Land-based Engineer",
+    "Principal Land-based Engineer",
+    "Lead Land-based Engineer",
+    "Chief Land-based Engineer"
+  ],
+  "Landscape Architect": [
+    "Graduate Landscape Architect",
+    "Landscape Architect",
+    "Senior Landscape Architect",
+    "Associate Landscape Architect",
+    "Principal Landscape Architect"
+  ],
+  "Learning Disability Nurse": [
+    "Learning Disability Nurse"
+  ],
+  "Learning Mentor": [
+    "Learning Mentor"
+  ],
+  "Lecturer (Adult Education)": [
+    "Associate Lecturer (Adult Education)",
+    "Lecturer (Adult Education)",
+    "Senior Lecturer (Adult Education)"
+  ],
+  "Lecturer (Further Education)": [
+    "Associate Lecturer (FE)",
+    "Lecturer (Further Education)",
+    "Senior Lecturer (FE)",
+    "Principal Lecturer (FE)",
+    "Head of Department (FE)"
+  ],
+  "Lecturer (Higher Education)": [
+    "Associate Lecturer (HE)",
+    "Lecturer (Higher Education)",
+    "Senior Lecturer (HE)",
+    "Reader",
+    "Professor",
+    "Chair Professor"
+  ],
+  "Legal Executive": [
+    "Legal Executive"
+  ],
+  "Leisure Centre Manager": [
+    "Assistant Leisure Centre Manager",
+    "Leisure Centre Manager",
+    "Senior Leisure Centre Manager",
+    "Head of Leisure Centre"
+  ],
+  "Licensed Conveyancer": [
+    "Licensed Conveyancer"
+  ],
+  "Local Government administrator": [
+    "Local Government administrator"
+  ],
+  "Local Government lawyer": [
+    "Local Government lawyer"
+  ],
+  "Logistics/Distribution Manager": [
+    "Assistant Logistics/Distribution Manager",
+    "Logistics/Distribution Manager",
+    "Senior Logistics/Distribution Manager",
+    "Head of Logistics/Distribution"
+  ],
+  "Magazine Features Editor": [
+    "Magazine Features Editor"
+  ],
+  "Magazine Journalist": [
+    "Staff Writer",
+    "Magazine Journalist",
+    "Senior Magazine Journalist",
+    "Features Editor",
+    "Deputy Editor",
+    "Editor"
+  ],
+  "Maintenance Engineer": [
+    "Graduate Maintenance Engineer",
+    "Maintenance Engineer",
+    "Senior Maintenance Engineer",
+    "Principal Maintenance Engineer",
+    "Lead Maintenance Engineer",
+    "Chief Maintenance Engineer"
+  ],
+  "Management accountant": [
+    "Assistant Management Accountant",
+    "Management Accountant",
+    "Senior Management Accountant",
+    "Head of Management Accounting"
+  ],
+  "Manufacturing Engineer": [
+    "Graduate Manufacturing Engineer",
+    "Manufacturing Engineer",
+    "Senior Manufacturing Engineer",
+    "Principal Manufacturing Engineer",
+    "Lead Manufacturing Engineer",
+    "Chief Manufacturing Engineer"
+  ],
+  "Manufacturing Machine Operator": [
+    "Manufacturing Machine Operator"
+  ],
+  "Manufacturing Toolmaker": [
+    "Manufacturing Toolmaker"
+  ],
+  "Marine Scientist": [
+    "Junior Marine Scientist",
+    "Marine Scientist",
+    "Senior Marine Scientist",
+    "Principal Marine Scientist",
+    "Chief Marine Scientist"
+  ],
+  "Market Research Analyst": [
+    "Junior Market Research Analyst",
+    "Market Research Analyst",
+    "Senior Market Research Analyst",
+    "Lead Market Research Analyst",
+    "Principal Market Research Analyst"
+  ],
+  "Market Research Executive": [
+    "Market Research Executive"
+  ],
+  "Marketing Assistant": [
+    "Marketing Assistant"
+  ],
+  "Marketing Executive": [
+    "Marketing Assistant",
+    "Marketing Executive",
+    "Senior Marketing Executive",
+    "Marketing Manager",
+    "Senior Marketing Manager",
+    "Head of Marketing",
+    "Marketing Director"
+  ],
+  "Marketing Manager (Direct)": [
+    "Marketing Executive",
+    "Marketing Manager (Direct)",
+    "Senior Marketing Manager (Direct)",
+    "Head of Direct Marketing"
+  ],
+  "Marketing Manager (Social Media)": [
+    "Social Media Executive",
+    "Social Media Manager",
+    "Marketing Manager (Social Media)",
+    "Senior Marketing Manager (Social Media)",
+    "Head of Social Media"
+  ],
+  "Materials Engineer": [
+    "Graduate Materials Engineer",
+    "Materials Engineer",
+    "Senior Materials Engineer",
+    "Principal Materials Engineer",
+    "Lead Materials Engineer",
+    "Chief Materials Engineer"
+  ],
+  "Materials Specialist": [
+    "Materials Specialist",
+    "Senior Materials Specialist",
+    "Lead Materials Specialist"
+  ],
+  "Mechanical Engineer": [
+    "Graduate Mechanical Engineer",
+    "Mechanical Engineer",
+    "Senior Mechanical Engineer",
+    "Principal Mechanical Engineer",
+    "Chief Mechanical Engineer"
+  ],
+  "Media Analyst": [
+    "Junior Media Analyst",
+    "Media Analyst",
+    "Senior Media Analyst",
+    "Lead Media Analyst",
+    "Principal Media Analyst"
+  ],
+  "Media Buyer": [
+    "Media Buyer"
+  ],
+  "Media Planner": [
+    "Media Planner"
+  ],
+  "Medical Physicist": [
+    "Medical Physicist"
+  ],
+  "Medical Representative": [
+    "Medical Representative"
+  ],
+  "Mental Health Nurse": [
+    "Mental Health Nurse"
+  ],
+  "Metallurgist": [
+    "Metallurgist"
+  ],
+  "Meteorologist": [
+    "Meteorologist"
+  ],
+  "Microbiologist": [
+    "Microbiologist"
+  ],
+  "Midwife": [
+    "Midwife"
+  ],
+  "Mining Engineer": [
+    "Graduate Mining Engineer",
+    "Mining Engineer",
+    "Senior Mining Engineer",
+    "Principal Mining Engineer",
+    "Lead Mining Engineer",
+    "Chief Mining Engineer"
+  ],
+  "Mobile Developer": [
+    "Junior Mobile Developer",
+    "Mobile Developer",
+    "Senior Mobile Developer",
+    "Lead Mobile Developer",
+    "Principal Mobile Developer"
+  ],
+  "Multimedia Programmer": [
+    "Multimedia Programmer"
+  ],
+  "Multimedia Specialists": [
+    "Multimedia Specialists",
+    "Senior Multimedia Specialists",
+    "Lead Multimedia Specialists"
+  ],
+  "Museum Education Officer": [
+    "Museum Education Officer",
+    "Senior Museum Education Officer",
+    "Lead Museum Education Officer"
+  ],
+  "Museum/Gallery Exhibition Officer": [
+    "Museum/Gallery Exhibition Officer",
+    "Senior Museum/Gallery Exhibition Officer",
+    "Lead Museum/Gallery Exhibition Officer"
+  ],
+  "Music Therapist": [
+    "Music Therapist"
+  ],
+  "Nanoscientist": [
+    "Junior Nanoscientist",
+    "Nanoscientist",
+    "Senior Nanoscientist",
+    "Principal Nanoscientist",
+    "Chief Nanoscientist"
+  ],
+  "Nature Conservation Officer": [
+    "Nature Conservation Officer"
+  ],
+  "Naval Architect": [
+    "Graduate Naval Architect",
+    "Naval Architect",
+    "Senior Naval Architect",
+    "Principal Naval Architect",
+    "Lead Naval Architect",
+    "Chief Naval Architect"
+  ],
+  "Network Administrator": [
+    "Junior Network Administrator",
+    "Network Administrator",
+    "Senior Network Administrator",
+    "Lead Network Administrator"
+  ],
+  "Nurse": [
+    "Student Nurse",
+    "Newly Qualified Nurse",
+    "Registered Nurse",
+    "Senior Nurse",
+    "Specialist Nurse",
+    "Lead Nurse",
+    "Charge Nurse",
+    "Ward Manager",
+    "Consultant Nurse"
+  ],
+  "Nutritional Therapist": [
+    "Nutritional Therapist"
+  ],
+  "Nutritionist": [
+    "Nutritionist"
+  ],
+  "Occupational Therapist": [
+    "Occupational Therapist"
+  ],
+  "Oceanographer": [
+    "Oceanographer"
+  ],
+  "Office Manager": [
+    "Assistant Office Manager",
+    "Office Manager",
+    "Senior Office Manager",
+    "Head of Office"
+  ],
+  "Operational Researcher": [
+    "Operational Researcher"
+  ],
+  "Orthoptist": [
+    "Orthoptist"
+  ],
+  "Outdoor Pursuits Manager": [
+    "Assistant Outdoor Pursuits Manager",
+    "Outdoor Pursuits Manager",
+    "Senior Outdoor Pursuits Manager",
+    "Head of Outdoor Pursuits"
+  ],
+  "Packaging Technologist": [
+    "Packaging Technologist"
+  ],
+  "Paramedic": [
+    "Paramedic"
+  ],
+  "Patent Attorney": [
+    "Patent Attorney"
+  ],
+  "Patent Examiner": [
+    "Patent Examiner"
+  ],
+  "Pension Scheme Manager": [
+    "Assistant Pension Scheme Manager",
+    "Pension Scheme Manager",
+    "Senior Pension Scheme Manager",
+    "Head of Pension Scheme"
+  ],
+  "Personal Assistant": [
+    "Personal Assistant"
+  ],
+  "Petroleum Engineer": [
+    "Graduate Petroleum Engineer",
+    "Petroleum Engineer",
+    "Senior Petroleum Engineer",
+    "Principal Petroleum Engineer",
+    "Lead Petroleum Engineer",
+    "Chief Petroleum Engineer"
+  ],
+  "Pharmacist": [
+    "Pre-registration Pharmacist",
+    "Pharmacist",
+    "Senior Pharmacist",
+    "Lead Pharmacist",
+    "Principal Pharmacist",
+    "Chief Pharmacist"
+  ],
+  "Pharmacologist": [
+    "Pharmacologist"
+  ],
+  "Pharmacovigilance Officer": [
+    "Pharmacovigilance Officer"
+  ],
+  "Photographer": [
+    "Assistant Photographer",
+    "Photographer",
+    "Senior Photographer",
+    "Lead Photographer"
+  ],
+  "PhysioTherapist": [
+    "PhysioTherapist"
+  ],
+  "Picture Researcher": [
+    "Picture Researcher"
+  ],
+  "Planning and Development Surveyor": [
+    "Planning and Development Surveyor"
+  ],
+  "Planning Technician": [
+    "Planning Technician"
+  ],
+  "Plant Breeder": [
+    "Plant Breeder"
+  ],
+  "Police Officer": [
+    "Police Officer"
+  ],
+  "Political Party Agent": [
+    "Political Party Agent"
+  ],
+  "Political Researcher": [
+    "Political Researcher"
+  ],
+  "Practice nurse": [
+    "Practice nurse"
+  ],
+  "Press Photographer": [
+    "Press Photographer"
+  ],
+  "Press Sub-editor": [
+    "Press Sub-editor"
+  ],
+  "Prison Officer": [
+    "Prison Officer"
+  ],
+  "Private Music Teacher": [
+    "Private Music Teacher"
+  ],
+  "Probation Officer": [
+    "Probation Officer",
+    "Senior Probation Officer",
+    "Lead Probation Officer"
+  ],
+  "Product Development Scientist": [
+    "Junior Product Development Scientist",
+    "Product Development Scientist",
+    "Senior Product Development Scientist",
+    "Principal Product Development Scientist",
+    "Chief Product Development Scientist"
+  ],
+  "Production Manager": [
+    "Assistant Production Manager",
+    "Production Manager",
+    "Senior Production Manager",
+    "Head of Production"
+  ],
+  "Programme Researcher": [
+    "Programme Researcher"
+  ],
+  "Project Manager": [
+    "Junior Project Manager",
+    "Project Manager",
+    "Senior Project Manager",
+    "Principal Project Manager",
+    "Programme Manager",
+    "Portfolio Manager"
+  ],
+  "Psychologist (Clinical)": [
+    "Assistant Psychologist",
+    "Clinical Psychologist",
+    "Senior Clinical Psychologist",
+    "Principal Clinical Psychologist",
+    "Consultant Clinical Psychologist"
+  ],
+  "Psychologist (Educational)": [
+    "Trainee Educational Psychologist",
+    "Educational Psychologist",
+    "Senior Educational Psychologist",
+    "Principal Educational Psychologist"
+  ],
+  "PsychoTherapist": [
+    "PsychoTherapist"
+  ],
+  "Public Affairs Consultant (Lobbyist)": [
+    "Public Affairs Consultant (Lobbyist)",
+    "Senior Public Affairs Consultant (Lobbyist)",
+    "Lead Public Affairs Consultant (Lobbyist)"
+  ],
+  "Public Affairs Consultant (Research)": [
+    "Public Affairs Consultant (Research)",
+    "Senior Public Affairs Consultant (Research)",
+    "Lead Public Affairs Consultant (Research)"
+  ],
+  "Public House Manager": [
+    "Assistant Public House Manager",
+    "Public House Manager",
+    "Senior Public House Manager",
+    "Head of Public House"
+  ],
+  "Public Librarian": [
+    "Public Librarian"
+  ],
+  "Public Relations (PR) Officer": [
+    "PR Assistant",
+    "PR Officer",
+    "Senior PR Officer",
+    "PR Manager",
+    "Senior PR Manager",
+    "Head of PR",
+    "PR Director"
+  ],
+  "QA Analyst": [
+    "Junior QA Analyst",
+    "QA Analyst",
+    "Senior QA Analyst",
+    "Lead QA Analyst",
+    "Principal QA Analyst",
+    "QA Analyst I",
+    "QA Analyst II",
+    "QA Analyst III"
+  ],
+  "Quality Assurance Manager": [
+    "QA Engineer",
+    "QA Manager",
+    "Senior QA Manager",
+    "Head of Quality Assurance",
+    "Director of Quality"
+  ],
+  "Quantity Surveyor": [
+    "Graduate Quantity Surveyor",
+    "Quantity Surveyor",
+    "Senior Quantity Surveyor",
+    "Associate Quantity Surveyor",
+    "Principal Quantity Surveyor"
+  ],
+  "Records Manager": [
+    "Assistant Records Manager",
+    "Records Manager",
+    "Senior Records Manager",
+    "Head of Records"
+  ],
+  "Recruitment Consultant": [
+    "Trainee Recruitment Consultant",
+    "Recruitment Consultant",
+    "Senior Recruitment Consultant",
+    "Principal Recruitment Consultant",
+    "Managing Recruitment Consultant"
+  ],
+  "Recycling Officer": [
+    "Recycling Officer"
+  ],
+  "Regulatory Affairs Officer": [
+    "Regulatory Affairs Officer"
+  ],
+  "Research Chemist": [
+    "Research Chemist"
+  ],
+  "Research Scientist": [
+    "Research Assistant",
+    "Research Scientist",
+    "Senior Research Scientist",
+    "Principal Research Scientist",
+    "Staff Research Scientist",
+    "Distinguished Research Scientist"
+  ],
+  "Restaurant Manager": [
+    "Assistant Restaurant Manager",
+    "Restaurant Manager",
+    "Senior Restaurant Manager",
+    "Head of Restaurant"
+  ],
+  "Retail Banker": [
+    "Customer Adviser",
+    "Personal Banker",
+    "Retail Banker",
+    "Senior Retail Banker",
+    "Branch Manager"
+  ],
+  "Retail Buyer": [
+    "Retail Buyer"
+  ],
+  "Retail Manager": [
+    "Assistant Retail Manager",
+    "Retail Manager",
+    "Senior Retail Manager",
+    "Head of Retail"
+  ],
+  "Retail Merchandiser": [
+    "Retail Merchandiser"
+  ],
+  "Retail Pharmacist": [
+    "Retail Pharmacist"
+  ],
+  "Sales Executive": [
+    "Sales Executive"
+  ],
+  "Scene of Crime Officer": [
+    "Scene of Crime Officer"
+  ],
+  "Secretary": [
+    "Secretary"
+  ],
+  "Seismic Interpreter": [
+    "Seismic Interpreter"
+  ],
+  "Site Engineer": [
+    "Graduate Site Engineer",
+    "Site Engineer",
+    "Senior Site Engineer",
+    "Principal Site Engineer",
+    "Lead Site Engineer",
+    "Chief Site Engineer"
+  ],
+  "Site Manager": [
+    "Assistant Site Manager",
+    "Site Manager",
+    "Senior Site Manager",
+    "Head of Site"
+  ],
+  "Social Researcher": [
+    "Social Researcher"
+  ],
+  "Social Worker": [
+    "Trainee Social Worker",
+    "Social Worker",
+    "Senior Social Worker",
+    "Advanced Practitioner",
+    "Principal Social Worker",
+    "Head of Social Work"
+  ],
+  "Software Developer": [
+    "Junior Software Developer",
+    "Software Developer",
+    "Senior Software Developer",
+    "Lead Software Developer",
+    "Principal Software Developer",
+    "Software Developer I",
+    "Software Developer II",
+    "Software Developer III"
+  ],
+  "Software Engineer": [
+    "Junior Software Engineer",
+    "Software Engineer",
+    "Senior Software Engineer",
+    "Staff Software Engineer",
+    "Principal Software Engineer",
+    "Lead Software Engineer",
+    "Software Engineer I",
+    "Software Engineer II",
+    "Software Engineer III",
+    "Distinguished Software Engineer"
+  ],
+  "Soil Scientist": [
+    "Junior Soil Scientist",
+    "Soil Scientist",
+    "Senior Soil Scientist",
+    "Principal Soil Scientist",
+    "Chief Soil Scientist"
+  ],
+  "Solicitor": [
+    "Trainee Solicitor",
+    "Solicitor",
+    "Senior Solicitor",
+    "Associate Solicitor",
+    "Senior Associate Solicitor",
+    "Partner"
+  ],
+  "Speech and Language Therapist": [
+    "Speech and Language Therapist"
+  ],
+  "Sports Coach": [
+    "Sports Coach"
+  ],
+  "Sports Development Officer": [
+    "Sports Development Officer",
+    "Senior Sports Development Officer",
+    "Lead Sports Development Officer"
+  ],
+  "Sports Therapist": [
+    "Sports Therapist"
+  ],
+  "Statistician": [
+    "Junior Statistician",
+    "Statistician",
+    "Senior Statistician",
+    "Principal Statistician",
+    "Chief Statistician"
+  ],
+  "Stockbroker": [
+    "Stockbroker"
+  ],
+  "Structural Engineer": [
+    "Graduate Structural Engineer",
+    "Structural Engineer",
+    "Senior Structural Engineer",
+    "Principal Structural Engineer",
+    "Associate Structural Engineer"
+  ],
+  "Systems Analyst": [
+    "Junior Systems Analyst",
+    "Systems Analyst",
+    "Senior Systems Analyst",
+    "Lead Systems Analyst",
+    "Principal Systems Analyst"
+  ],
+  "Systems Developer": [
+    "Junior Systems Developer",
+    "Systems Developer",
+    "Senior Systems Developer",
+    "Lead Systems Developer",
+    "Principal Systems Developer"
+  ],
+  "Tax Inspector": [
+    "Tax Inspector"
+  ],
+  "Teacher (Nursery Years)": [
+    "Trainee Teacher (Nursery)",
+    "Newly Qualified Teacher (Nursery)",
+    "Teacher (Nursery Years)",
+    "Senior Teacher (Nursery)",
+    "Head of Early Years"
+  ],
+  "Teacher (Primary)": [
+    "Trainee Teacher (Primary)",
+    "Newly Qualified Teacher (Primary)",
+    "Teacher (Primary)",
+    "Senior Teacher (Primary)",
+    "Assistant Head Teacher",
+    "Head Teacher"
+  ],
+  "Teacher (Secondary)": [
+    "Trainee Teacher (Secondary)",
+    "Newly Qualified Teacher (Secondary)",
+    "Teacher (Secondary)",
+    "Senior Teacher",
+    "Head of Department",
+    "Assistant Head Teacher",
+    "Deputy Head Teacher",
+    "Head Teacher"
+  ],
+  "Teacher (Special Educational Needs)": [
+    "Trainee SEN Teacher",
+    "SEN Teacher",
+    "Teacher (Special Educational Needs)",
+    "Senior SEN Teacher",
+    "SENCO (Special Educational Needs Coordinator)",
+    "Head of SEN"
+  ],
+  "Teaching/Classroom Assistant": [
+    "Teaching/Classroom Assistant"
+  ],
+  "Technical Author": [
+    "Technical Author"
+  ],
+  "Technical Sales Engineer": [
+    "Graduate Technical Sales Engineer",
+    "Technical Sales Engineer",
+    "Senior Technical Sales Engineer",
+    "Principal Technical Sales Engineer",
+    "Lead Technical Sales Engineer",
+    "Chief Technical Sales Engineer"
+  ],
+  "TEFL/TESL Teacher": [
+    "TEFL/TESL Teacher"
+  ],
+  "Television Production Assistant": [
+    "Television Production Assistant"
+  ],
+  "Test Automation Developer": [
+    "Junior Test Automation Developer",
+    "Test Automation Developer",
+    "Senior Test Automation Developer",
+    "Lead Test Automation Developer",
+    "Principal Test Automation Developer"
+  ],
+  "Tour Guide": [
+    "Tour Guide"
+  ],
+  "Tour Operator": [
+    "Tour Operator"
+  ],
+  "Tour/Holiday Representative": [
+    "Tour/Holiday Representative"
+  ],
+  "Tourism Officer": [
+    "Tourism Officer",
+    "Senior Tourism Officer",
+    "Lead Tourism Officer"
+  ],
+  "Tourist Information Manager": [
+    "Assistant Tourist Information Manager",
+    "Tourist Information Manager",
+    "Senior Tourist Information Manager",
+    "Head of Tourist Information"
+  ],
+  "Town and Country Planner": [
+    "Town and Country Planner"
+  ],
+  "Toxicologist": [
+    "Toxicologist"
+  ],
+  "Trade Union Official": [
+    "Trade Union Official"
+  ],
+  "Trade Union Research Officer": [
+    "Trade Union Research Officer"
+  ],
+  "Trader": [
+    "Trader"
+  ],
+  "Trading Standards Officer": [
+    "Trading Standards Officer"
+  ],
+  "Training and Development Officer": [
+    "Training and Development Officer",
+    "Senior Training and Development Officer",
+    "Lead Training and Development Officer"
+  ],
+  "Translator": [
+    "Trainee Translator",
+    "Translator",
+    "Senior Translator",
+    "Lead Translator",
+    "Head of Translation"
+  ],
+  "Transportation Planner": [
+    "Transportation Planner"
+  ],
+  "Travel Agent": [
+    "Travel Agent"
+  ],
+  "TV/Film/Theatre Set Designer": [
+    "Junior TV/Film/Theatre Set Designer",
+    "TV/Film/Theatre Set Designer",
+    "Senior TV/Film/Theatre Set Designer",
+    "Lead TV/Film/Theatre Set Designer",
+    "Principal TV/Film/Theatre Set Designer"
+  ],
+  "UX Designer": [
+    "Junior UX Designer",
+    "UX Designer",
+    "Senior UX Designer",
+    "Lead UX Designer",
+    "Principal UX Designer",
+    "Staff UX Designer"
+  ],
+  "Validation Engineer": [
+    "Graduate Validation Engineer",
+    "Validation Engineer",
+    "Senior Validation Engineer",
+    "Principal Validation Engineer",
+    "Lead Validation Engineer",
+    "Chief Validation Engineer"
+  ],
+  "Veterinary Nurse": [
+    "Veterinary Nurse"
+  ],
+  "Veterinary Surgeon": [
+    "Veterinary Surgeon"
+  ],
+  "Video Game Designer": [
+    "Junior Game Designer",
+    "Game Designer",
+    "Senior Game Designer",
+    "Lead Game Designer",
+    "Principal Game Designer",
+    "Creative Director"
+  ],
+  "Video Game Developer": [
+    "Junior Game Developer",
+    "Game Developer",
+    "Senior Game Developer",
+    "Lead Game Developer",
+    "Principal Game Developer",
+    "Technical Director"
+  ],
+  "Volunteer Work Organiser": [
+    "Volunteer Work Organiser"
+  ],
+  "Waste Management Officer": [
+    "Waste Management Officer"
+  ],
+  "Water Conservation Officer": [
+    "Water Conservation Officer"
+  ],
+  "Water Engineer": [
+    "Graduate Water Engineer",
+    "Water Engineer",
+    "Senior Water Engineer",
+    "Principal Water Engineer",
+    "Lead Water Engineer",
+    "Chief Water Engineer"
+  ],
+  "Web Designer": [
+    "Junior Web Designer",
+    "Web Designer",
+    "Senior Web Designer",
+    "Lead Web Designer",
+    "Principal Web Designer"
+  ],
+  "Web Developer": [
+    "Junior Web Developer",
+    "Web Developer",
+    "Senior Web Developer",
+    "Lead Web Developer",
+    "Principal Web Developer",
+    "Web Developer I",
+    "Web Developer II",
+    "Web Developer III"
+  ],
+  "Welfare Rights Adviser": [
+    "Welfare Rights Adviser",
+    "Senior Welfare Rights Adviser",
+    "Lead Welfare Rights Adviser"
+  ],
+  "Writer": [
+    "Writer"
+  ],
+  "Youth Worker": [
+    "Youth Worker"
+  ]
+}
